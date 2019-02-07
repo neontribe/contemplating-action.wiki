@@ -1,4 +1,4 @@
-We are using milestones, issues and the wiki. We are not using labels nor projects.
+We are using milestones, issues, labels and the wiki. We are not using projects.
 
 **Milestones** are for grouping tasks into deadlines. Particularly when the tasks are blocking progress on to next stage.
 
@@ -6,7 +6,7 @@ We are using milestones, issues and the wiki. We are not using labels nor projec
 
 The **Wiki** is being used for overall project documentation - like timelines, protocols and processes.
 
-We are logging time in Kimai under these categories:
+We are logging time in Kimai under these categories which are also used as **labels** so that people can easily see which tasks are available to them:
 * User Research/Workshops/Story Collection
 * Design (visual)
 * Development (writing code)
