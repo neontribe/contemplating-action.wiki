@@ -7,9 +7,9 @@ We are using milestones, issues and the wiki. We are not using labels nor projec
 The **Wiki** is being used for overall project documentation - like timelines, protocols and processes.
 
 We are logging time in Kimai under these categories:
-User Research/Workshops/Story Collection
-Design (visual)
-Development (writing code)
-Project Management and marketing
-Testing
-Sys Admin
+* User Research/Workshops/Story Collection
+* Design (visual)
+* Development (writing code)
+* Project Management and marketing
+* Testing
+* Sys Admin
