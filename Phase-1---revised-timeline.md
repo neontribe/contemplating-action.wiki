@@ -2,4 +2,4 @@
 * By mid March: [Create Demo version](https://github.com/neontribe/contemplating-action/milestone/1)
 * By end July: [Create 3 charity versions](https://github.com/neontribe/contemplating-action/milestone/3)
 * By end April: [Metrics & Survey to monitor success](https://github.com/neontribe/contemplating-action/milestone/2)
-* Bye end August: [Test charity versions](https://github.com/neontribe/contemplating-action/milestone/5)
+* By end August: [Test charity versions](https://github.com/neontribe/contemplating-action/milestone/5)
