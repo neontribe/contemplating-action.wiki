@@ -1,5 +1,7 @@
 ContemplatingAction 
 
+Budget: as signed off by CAST (amended slightly from original) https://docs.google.com/spreadsheets/d/1s1kQOMbH9uKZoNxnmDwLptundjwDpBYO3UvCfgQ9xag/edit?usp=sharing
+
 Challenge
 
 ContemplatingAction starts from the idea that people who need to make a change in their lives are often on a similar overall journey which travels broadly along the following lines:
